@@ -4,7 +4,7 @@
 
 🌐 **Website:** [deborahdore.github.io](https://deborahdore.github.io)
 
-**Open to research internships at frontier AI labs, starting May–July 2027.** If you'd like to talk about it, or about my research, [send me an email](mailto:deborah.dore@outlook.com).
+**Open to research internships at frontier AI labs, starting May–July 2027.** If you'd like to talk about it, or about my research, [send me an email](mailto:deborah.dore@cnrs.fr).
 
 ---
 
@@ -38,4 +38,4 @@ The full list of publications is on [my website](https://deborahdore.github.io/p
 
 ## Find me
 
-[Google Scholar](https://scholar.google.com/citations?user=ZLle29QAAAAJ) · [DBLP](https://dblp.org/pid/414/7929) · [ORCID](https://orcid.org/0009-0004-7248-6086) · [LinkedIn](https://www.linkedin.com/in/deborah-dore) · [Hugging Face](https://huggingface.co/ddore14) · [Email](mailto:deborah.dore@outlook.com)
+[Google Scholar](https://scholar.google.com/citations?user=ZLle29QAAAAJ) · [DBLP](https://dblp.org/pid/414/7929) · [ORCID](https://orcid.org/0009-0004-7248-6086) · [LinkedIn](https://www.linkedin.com/in/deborah-dore) · [Hugging Face](https://huggingface.co/ddore14) · [Email](mailto:deborah.dore@cnrs.fr)

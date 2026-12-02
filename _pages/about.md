@@ -54,4 +54,4 @@ My research spans everything from model pre-training (check out [RooseBERT](http
 
 All my work is publicly available on [GitHub](https://github.com/deborahdore).
 
-<strong>I'm currently looking for an internship at a frontier AI lab.</strong> If you'd like to talk about it, or about my research, [send me an email](mailto:deborah.dore@outlook.com)!
+<strong>I'm currently looking for an internship at a frontier AI lab.</strong> If you'd like to talk about it, or about my research, [send me an email](mailto:deborah.dore@cnrs.fr)!
